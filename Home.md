@@ -27,7 +27,11 @@ Debian 10
 
 ### 2 x 2.5Gb NICs
 
+* https://wiki.odroid.com/odroid-h2/hardware/install_ethernet_driver_on_h2plus
+
 ### Wireless
+
+* https://wiki.odroid.com/odroid-h2/application_note/howto_wifi_driver_rtl8812au
 
 # Initial Harbor setup via 7error docker-harbor project
 
