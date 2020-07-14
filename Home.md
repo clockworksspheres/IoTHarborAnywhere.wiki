@@ -49,7 +49,7 @@ For the setup and configuration of a custom deployment of the 7error docker-harb
 
 # CI/CD process discussion 
 
-## For cookiecutter templating 
+## For [cookiecutter](https://github.com/cookiecutter/cookiecutter) templating 
 
 ### * For the setup and configuration of a custom deployment of the 7error docker-harbor project
 
