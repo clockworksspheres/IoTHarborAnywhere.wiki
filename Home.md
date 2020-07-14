@@ -19,7 +19,7 @@ Odroid H2+
    * 2T Samsung 960 ssd for project space (container and project storage)
 
 
-#Initial OS setup for the prototype of the project
+# Initial OS setup for the prototype of the project
 
 * Debian 10
 
