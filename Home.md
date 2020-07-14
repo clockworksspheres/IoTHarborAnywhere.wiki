@@ -61,8 +61,7 @@ For the setup and configuration of a custom deployment of the 7error docker-harb
    * [PlantUML](https://plantuml.com/)
    * [ghidra](https://ghidra-sre.org/)
 
-   * Please note the link pointers to other container collections in the oci-containers project - these links can be used as reference for learning container tech
-   * https://github.com/clockworksspheres/oci-containers/tree/dev/awesome-container-links
+   * Please note the link pointers to other container collections in the oci-containers project - these links can be used as reference for learning container tech : https://github.com/clockworksspheres/oci-containers/tree/dev/awesome-container-links
 
 ### * Tool stack containers
 
