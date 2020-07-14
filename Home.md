@@ -43,7 +43,7 @@ Odroid H2+
 
 # Initial Harbor setup via 7error docker-harbor project
 
-# Discussion on cookiecutter templateing
+# Discussion on [cookiecutter](https://github.com/cookiecutter/cookiecutter) templateing
 
 For the setup and configuration of a custom deployment of the 7error docker-harbor project
 
