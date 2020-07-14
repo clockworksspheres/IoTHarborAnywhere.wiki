@@ -18,7 +18,7 @@ Ramdisks can be critical to build processes - especially to evade build caching 
 Odroid H2+
    * 32Gb DDR4 memory
    * 256Gb M.2 NVME SSD for the OS
-   * 2T Samsung 960 SATA ssd for project space (container and project storage)
+   * 2T Samsung 960 SATA III ssd for project space (container and project storage)
 
 # Initial OS setup for the prototype of the project
 
