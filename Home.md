@@ -1,0 +1,58 @@
+Welcome to the IoTHarborAnywhere wiki!
+
+# Introduction
+
+Embedded systems, HPC, cloud, virtualization, cloud (on premises, private and public clouds), enterprise and secure computing and networks, CI/CD practices and process pipeline automation are key to any and all projects I have worked on for over a decade. Full stack, build/compile stacks and kernel builds can take time for setup and configuration, prior to work actually getting done.  
+Setting up, configuring, maintaining, systems and network services can be time consuming and require time and expertise from design to end of life.  Tools and tool stacks, from UML, mind mapping and documentation all take time and to set up, deploy, let alone learn how to integrate into service and systems design processes.
+
+This project is for the architecture, design, deployment, CI/CD, and maintenance of a documented easily portable container infrastructure, to pick up and take to whatever remote or local location to perform work.  
+
+This project's purpose is to continue to automate creation of containers and virtual systems, as well as development, test and production deployment of these systems is my current professional focus. These containers, virtual systems, and processes are being architected to easily be able to support all areas of computer science and engineering, including cyber security, embedded systems, HPC, enterprise services and configuration management.
+
+# Initial hardware setup for the prototype of the project:
+
+Odroid H2+
+   32Gb DDR4 memory
+   256Gb M.2 SSD for the OS
+   2T Samsung 960 ssd for project space (container and project storage)
+
+
+#Initial OS setup for the prototype of the project
+
+Debian 10
+
+## dkms to get networking up and running properly
+
+### 2 x 2.5Gb NICs
+
+### Wireless
+
+# Initial Harbor setup via 7error docker-harbor project
+
+# Discussion on cookiecutter templateing for the setup and configuration of a custom deployment of the 7error docker-harbor project
+
+# Basic CI/CD processes discussion for a container
+
+# CI/CD process discussion for the cookiecutter templating for the setup and configuration of a custom deployment of the 7error docker-harbor project
+
+# Build of a PyQt build stack, for multiple platforms
+
+Stack to include:
+Qt
+SIP
+PyQt/Pyside2
+Pyinstaller (to pull all python dependancies into a single app, so as to not required external dependancies)
+Installer wrapper
+   for Deb packages
+   for rpm packages
+   for macOS packages (luggage?)
+
+   ## Debian
+   ## CentOS
+   ## macOS
+   ## RHEL
+   ## Ubuntu
+
+
+
+
