@@ -2,7 +2,9 @@ Welcome to the IoTHarborAnywhere wiki!
 
 # Introduction
 
-Embedded systems, HPC, cloud, virtualization, cloud (on premises, private and public clouds), enterprise and secure computing and networks, CI/CD practices and process pipeline automation are key to any and all projects I have worked on for over a decade. Full stack, build/compile stacks and kernel builds can take time for setup and configuration, prior to work actually getting done.  
+Embedded systems, HPC, cloud, virtualization, cloud (on premises, private and public clouds), enterprise and secure computing and networks, CI/CD practices and process pipeline automation are key to any and all projects I have worked on for over a decade. Full stack, build/compile stacks and kernel builds can take time for setup and configuration, prior to work actually getting done.
+
+
 Setting up, configuring, maintaining, systems and network services can be time consuming and require time and expertise from design to end of life.  Tools and tool stacks, from UML, mind mapping and documentation all take time and to set up, deploy, let alone learn how to integrate into service and systems design processes.
 
 This project is for the architecture, design, deployment, CI/CD, and maintenance of a documented easily portable container infrastructure, to pick up and take to whatever remote or local location to perform work.  
@@ -32,8 +34,6 @@ Debian 10
 # Discussion on cookiecutter templateing
 
 For the setup and configuration of a custom deployment of the 7error docker-harbor project
-
-# 
 
 # CI/CD process discussion 
 
