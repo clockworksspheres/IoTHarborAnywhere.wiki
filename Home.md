@@ -51,6 +51,15 @@ For the setup and configuration of a custom deployment of the 7error docker-harb
 
 ### * For the setup and configuration of a custom deployment of the 7error docker-harbor project
 ### * Single tool containers
+    * Umbrello
+    * cherrytree
+    * vym
+    * hamster-time-tracker
+
+    * Please note the pointers to other container collections in the oci-containers project:
+       #### Links to groups of containers that can be used as reference for learning container tech
+       * https://github.com/clockworksspheres/oci-containers/tree/dev/awesome-container-links
+
 ### * Tool stack containers
 ### * Single service
 ### * Service stacks (multiple services connected to make a larger service - ie LAMP, ELK, JAMF, etc)
