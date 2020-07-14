@@ -29,11 +29,23 @@ Debian 10
 
 # Initial Harbor setup via 7error docker-harbor project
 
-# Discussion on cookiecutter templateing for the setup and configuration of a custom deployment of the 7error docker-harbor project
+# Discussion on cookiecutter templateing
 
-# Basic CI/CD processes discussion for a container
+For the setup and configuration of a custom deployment of the 7error docker-harbor project
 
-# CI/CD process discussion for the cookiecutter templating for the setup and configuration of a custom deployment of the 7error docker-harbor project
+# 
+
+# CI/CD process discussion 
+
+## For cookiecutter templating 
+
+### * For the setup and configuration of a custom deployment of the 7error docker-harbor project
+### * Single tool containers
+### * Tool stack containers
+### * Single service
+### * Service stacks (multiple services connected to make a larger service - ie LAMP, ELK, JAMF, etc)
+
+## Basic CI/CD processes discussion for a container
 
 # Build of a PyQt build stack, for multiple platforms
 
