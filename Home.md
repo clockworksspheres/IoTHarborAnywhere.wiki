@@ -61,10 +61,27 @@ For the setup and configuration of a custom deployment of the 7error docker-harb
    * https://github.com/clockworksspheres/oci-containers/tree/dev/awesome-container-links
 
 ### * Tool stack containers
+
 ### * Single service
+   * Database
+   * Web service
+   * memcached service
+   * NTP service
+   * DHCP
+   * DNS
+   * mail
+   * License server
+
 ### * Service stacks (multiple services connected to make a larger service - ie LAMP, ELK, JAMF, etc)
+   * LAMP stack
+   * JAMF stack
+   * ELK stack
+   * CI/CD stack
 
 ### * Basic CI/CD processes discussion for a container
+   * GoCD
+   * Jenkins
+   * ??? - would love suggestions
 
 ### * Build of a PyQt build stack, for multiple platforms
 
@@ -84,6 +101,6 @@ Stack to include:
    * RHEL
    * Ubuntu
 
-This project would enjoy any possible potential collaboration!
+# This project would enjoy any possible potential collaboration!
 
-If you are interested in finding out more, please email roy.nielsen17@gmail.com
+# If you are interested in finding out more, please email roy.nielsen17@gmail.com
