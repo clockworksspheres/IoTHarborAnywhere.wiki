@@ -11,17 +11,23 @@ This project is for the architecture, design, deployment, CI/CD, and maintenance
 
 This project's purpose is to continue to automate creation of containers and virtual systems, as well as development, test and production deployment of these systems is my current professional focus. These containers, virtual systems, and processes are being architected to easily be able to support all areas of computer science and engineering, including cyber security, embedded systems, HPC, enterprise services and configuration management.
 
+Ramdisks can be critical to build processes - especially to evade build caching problems from repeated build processes.  This is the reason for maxing out the memory on the hardware platform.  Provide enough memory for both the services for Harbor and memory enough to create ramdisks to both speed up build processes, as well as eliminate cacheing problems from repeated build processes.  Ramdisks that take more than physical memory, should start writing into swap, on the M.2 NVME disk, which should be not much slower than the ramdisk itself.
+
 # Initial hardware setup for the prototype of the project:
 
 Odroid H2+
    * 32Gb DDR4 memory
-   * 256Gb M.2 SSD for the OS
+   * 256Gb M.2 NVME SSD for the OS
    * 2T Samsung 960 ssd for project space (container and project storage)
-
 
 # Initial OS setup for the prototype of the project
 
 * Debian 10
+
+## Initial project partitioning on the 256Gb M.2 NVME disk
+   * 2Gb /boot (ext4)
+   * 64Gb swap
+   * The rest / (for root)
 
 ## dkms to get networking up and running properly
 
