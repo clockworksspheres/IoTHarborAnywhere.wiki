@@ -50,17 +50,21 @@ For the setup and configuration of a custom deployment of the 7error docker-harb
 ## For cookiecutter templating 
 
 ### * For the setup and configuration of a custom deployment of the 7error docker-harbor project
+
 ### * Single tool containers
    * Umbrello
    * cherrytree
    * vym
    * hamster-time-tracker
 
-   * Please note the pointers to other container collections in the oci-containers project:
-#### Links to groups of containers that can be used as reference for learning container tech
+   * Please note the link pointers to other container collections in the oci-containers project - these links can be used as reference for learning container tech
    * https://github.com/clockworksspheres/oci-containers/tree/dev/awesome-container-links
 
 ### * Tool stack containers
+
+* Architecture/design/reverse engineering tools - Vym, cherrytree, hamster-time-tracker, PlantUML, Ghidra
+* Tools for building firmware/emmc embedded images
+* PyQt/Pyside2 compile stack - stack to include Qt, SIP, PyQt/Pyside2, Pyinstaller, Installer wrappers (for deb, rpm, pkg, mpkg, etc)
 
 ### * Single service
    * Database
