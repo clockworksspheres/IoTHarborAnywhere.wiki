@@ -54,18 +54,26 @@ For the setup and configuration of a custom deployment of the 7error docker-harb
 ### * For the setup and configuration of a custom deployment of the 7error docker-harbor project
 
 ### * Single tool containers
-   * Umbrello
-   * cherrytree
-   * vym
-   * hamster-time-tracker
+   * [Umbrello](https://umbrello.kde.org/)
+   * [cherrytree](https://www.giuspen.com/cherrytree/)
+   * [vym](http://www.insilmaril.de/vym/)
+   * [hamster-time-tracker](https://github.com/projecthamster/hamster)
+   * [PlantUML](https://plantuml.com/)
+   * [ghidra](https://ghidra-sre.org/)
 
    * Please note the link pointers to other container collections in the oci-containers project - these links can be used as reference for learning container tech
    * https://github.com/clockworksspheres/oci-containers/tree/dev/awesome-container-links
 
 ### * Tool stack containers
 
-* Architecture/design/reverse engineering tools - Vym, cherrytree, hamster-time-tracker, PlantUML, Ghidra
+#A Note on container layers#
+
+Containers contain 'layers' - when building a container, a 'layer' is created for each line of writing to the container storage.  If a layer can be found in the registry being used, it will not rebuild that layer, but pull it to be used in the new container recipe.  This makes for faster building of containers that contain multiple sets of write lines - when there is heavy re-use of layers between projects found in the container registry.
+
+* Architecture/design/reverse engineering tools - [Umbrello](https://umbrello.kde.org/), [vym](http://www.insilmaril.de/vym/), [cherrytree](https://www.giuspen.com/cherrytree/), [hamster-time-tracker](https://github.com/projecthamster/hamster), [PlantUML](https://plantuml.com/), [ghidra](https://ghidra-sre.org/)
+
 * Tools for building firmware/emmc embedded images
+
 * PyQt/Pyside2 compile stack - stack to include Qt, SIP, PyQt/Pyside2, Pyinstaller, Installer wrappers (for deb, rpm, pkg, mpkg, etc)
 
 ### * Single service
