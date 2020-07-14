@@ -14,14 +14,14 @@ This project's purpose is to continue to automate creation of containers and vir
 # Initial hardware setup for the prototype of the project:
 
 Odroid H2+
-   32Gb DDR4 memory
-   256Gb M.2 SSD for the OS
-   2T Samsung 960 ssd for project space (container and project storage)
+   * 32Gb DDR4 memory
+   * 256Gb M.2 SSD for the OS
+   * 2T Samsung 960 ssd for project space (container and project storage)
 
 
 #Initial OS setup for the prototype of the project
 
-Debian 10
+* Debian 10
 
 ## dkms to get networking up and running properly
 
