@@ -3,9 +3,9 @@
 ## Tools that lead to the project idea, and first tools to be integrated into the project
 
 packer 
-https://www.packer.io/intro
-https://www.packer.io/guides
-https://www.packer.io/docs
+\\https://www.packer.io/intro
+\\https://www.packer.io/guides
+\\https://www.packer.io/docs
 
 vagrant 
 https://www.vagrantup.com/intro
