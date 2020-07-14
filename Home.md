@@ -45,25 +45,25 @@ For the setup and configuration of a custom deployment of the 7error docker-harb
 ### * Single service
 ### * Service stacks (multiple services connected to make a larger service - ie LAMP, ELK, JAMF, etc)
 
-## Basic CI/CD processes discussion for a container
+### * Basic CI/CD processes discussion for a container
 
-# Build of a PyQt build stack, for multiple platforms
+### * Build of a PyQt build stack, for multiple platforms
 
 Stack to include:
-Qt
-SIP
-PyQt/Pyside2
-Pyinstaller (to pull all python dependancies into a single app, so as to not required external dependancies)
-Installer wrapper
-   for Deb packages
-   for rpm packages
-   for macOS packages (luggage?)
-
-   ## Debian
-   ## CentOS
-   ## macOS
-   ## RHEL
-   ## Ubuntu
+* Qt
+* SIP
+* PyQt/Pyside2
+* Pyinstaller (to pull all python dependancies into a single app, so as to not required external dependancies)
+* Installer wrapper
+   * for Deb packages
+   * for rpm packages
+   * for macOS packages (luggage?)
+#### OS order for building these build stacks (unless help is offered)
+   * Debian
+   * CentOS
+   * macOS
+   * RHEL
+   * Ubuntu
 
 
 
