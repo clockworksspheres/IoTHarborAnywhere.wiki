@@ -65,6 +65,6 @@ Stack to include:
    * RHEL
    * Ubuntu
 
+This project would enjoy any possible potential collaboration!
 
-
-
+If you are interested in finding out more, please email roy.nielsen17@gmail.com
