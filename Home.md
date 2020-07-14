@@ -11,6 +11,8 @@ This project is for the architecture, design, deployment, CI/CD, and maintenance
 
 This project's purpose is to continue to automate creation of containers and virtual systems, as well as development, test and production deployment of these systems is my current professional focus. These containers, virtual systems, and processes are being architected to easily be able to support all areas of computer science and engineering, including cyber security, embedded systems, HPC, enterprise services and configuration management.
 
+The [Harbor](https://goharbor.io/) container registry will house the containers and images needed for this effort.  Containers will be built with [packer](https://www.packer.io/intro), [docker](https://www.docker.com/), [buildah](https://buildah.io/) and managed with [vagrant](https://www.vagrantup.com/intro), [podman](https://podman.io/), [skopeo](https://github.com/containers/skopeo) and [docker](https://www.docker.com/).
+
 [Ramdisk](https://github.com/clockworksspheres/ramdisk)s can be critical to build processes - especially to evade build caching problems from repeated build processes.  This is the reason for maxing out the memory on the hardware platform.  Provide enough memory for both the services for Harbor and memory enough to create [ramdisk](https://github.com/clockworksspheres/ramdisk)s to both speed up build processes, as well as eliminate cacheing problems from repeated build processes.  [Ramdisk](https://github.com/clockworksspheres/ramdisk)s that take more than physical memory, should start writing into swap, on the M.2 NVME disk, which should be not much slower than the [ramdisk](https://github.com/clockworksspheres/ramdisk) itself.
 
 # Initial hardware setup for the prototype of the project:
