@@ -67,15 +67,15 @@ For the setup and configuration of a custom deployment of the 7error docker-harb
       * external to the project
          * []() 
 
-   * [vym](http://www.insilmaril.de/vym/) ()
+   * [vym](http://www.insilmaril.de/vym/)
       * clockworkspheres specific
-         * [centos based](https://github.com/clockworksspheres/oci-containers/tree/dev/cs-containers/os-based/centos/productivity/vym) 
+         * [centos based packer container recipe](https://github.com/clockworksspheres/oci-containers/tree/dev/cs-containers/os-based/centos/productivity/vym) 
       * external to the project
          * []() 
 
-   * [hamster-time-tracker](https://github.com/projecthamster/hamster) ()
+   * [hamster-time-tracker](https://github.com/projecthamster/hamster)
       * clockworkspheres specific
-         * [centos based](https://github.com/clockworksspheres/oci-containers/tree/dev/cs-containers/os-based/centos/productivity/hamster)
+         * [centos based packer container recipe](https://github.com/clockworksspheres/oci-containers/tree/dev/cs-containers/os-based/centos/productivity/hamster)
       * external to the project
          * []() 
 
