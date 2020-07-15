@@ -55,7 +55,7 @@ For the setup and configuration of a custom deployment of the 7error docker-harb
 
 ### * Single tool containers
    * [Umbrello](https://umbrello.kde.org/)
-   * [cherrytree](https://www.giuspen.com/cherrytree/)
+   * [cherrytree](https://www.giuspen.com/cherrytree/) ([centos based](https://github.com/clockworksspheres/oci-containers/tree/dev/cs-containers/os-based/centos/productivity/cherrytree))
    * [vym](http://www.insilmaril.de/vym/)
    * [hamster-time-tracker](https://github.com/projecthamster/hamster)
    * [PlantUML](https://plantuml.com/)
