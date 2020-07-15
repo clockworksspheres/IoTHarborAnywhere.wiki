@@ -63,7 +63,7 @@ For the setup and configuration of a custom deployment of the 7error docker-harb
 
    * [cherrytree](https://www.giuspen.com/cherrytree/) 
       * clockworkspheres specific
-         * [centos based packer container recipe](https://github.com/clockworksspheres/oci-containers/tree/dev/cs-containers/os-based/centos/productivity/cherrytree)
+         * [centos](https://github.com/clockworksspheres/oci-containers/tree/dev/cs-containers/os-based/centos/productivity/cherrytree) based packer container recipe
       * external to the project
          * []() 
 
