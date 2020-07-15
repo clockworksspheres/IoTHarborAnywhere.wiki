@@ -4,7 +4,6 @@ Welcome to the IoTHarborAnywhere wiki!
 
 Embedded systems, HPC, cloud, virtualization, cloud (on premises, private and public clouds), enterprise and secure computing and networks, CI/CD practices and process pipeline automation are key to any and all projects I have worked on for over a decade. Full stack, build/compile stacks and kernel builds can take time for setup and configuration, prior to work actually getting done.
 
-
 Setting up, configuring, maintaining, systems and network services can be time consuming and require time and expertise from design to end of life.  Tools and tool stacks, from UML, mind mapping and documentation all take time and to set up, deploy, let alone learn how to integrate into service and systems design processes.
 
 This project is for the architecture, design, deployment, CI/CD, and maintenance of a documented easily portable container infrastructure, to pick up and take to whatever remote or local location to perform work.  
@@ -14,6 +13,10 @@ This project's purpose is to continue to automate creation of containers and vir
 The [Harbor](https://goharbor.io/) container registry will house the containers and images needed for this effort.  Containers will be built with [packer](https://www.packer.io/intro), [docker](https://www.docker.com/), [buildah](https://buildah.io/) and managed with [vagrant](https://www.vagrantup.com/intro), [podman](https://podman.io/), [skopeo](https://github.com/containers/skopeo) and [docker](https://www.docker.com/).
 
 [Ramdisk](https://github.com/clockworksspheres/ramdisk)s can be critical to build processes - especially to evade build caching problems from repeated build processes.  This is the reason for maxing out the memory on the hardware platform.  Provide enough memory for both the services for Harbor and memory enough to create [ramdisk](https://github.com/clockworksspheres/ramdisk)s to both speed up build processes, as well as eliminate cacheing problems from repeated build processes.  [Ramdisk](https://github.com/clockworksspheres/ramdisk)s that take more than physical memory, should start writing into swap, on the M.2 NVME disk, which should be not much slower than the [ramdisk](https://github.com/clockworksspheres/ramdisk) itself.
+
+[Awesome](https://github.com/clockworksspheres/oci-containers/tree/dev/awesome-container-links) container links
+
+Cool cloud realated [Awesome](https://github.com/clockworksspheres/oci-containers/tree/dev/awesome-lists) lists
 
 # Initial hardware setup for the prototype of the project:
 
