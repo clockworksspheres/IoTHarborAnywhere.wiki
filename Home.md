@@ -54,12 +54,42 @@ For the setup and configuration of a custom deployment of the 7error docker-harb
 ### * For the setup and configuration of a custom deployment of the 7error docker-harbor project
 
 ### * Single tool containers
+
    * [Umbrello](https://umbrello.kde.org/)
-   * [cherrytree](https://www.giuspen.com/cherrytree/) ([centos based](https://github.com/clockworksspheres/oci-containers/tree/dev/cs-containers/os-based/centos/productivity/cherrytree))
-   * [vym](http://www.insilmaril.de/vym/) ([centos based](https://github.com/clockworksspheres/oci-containers/tree/dev/cs-containers/os-based/centos/productivity/vym))
-   * [hamster-time-tracker](https://github.com/projecthamster/hamster) ([centos based](https://github.com/clockworksspheres/oci-containers/tree/dev/cs-containers/os-based/centos/productivity/hamster))
+      * clockworkspheres specific
+         * []() 
+      * external to the project
+         * []() 
+
+   * [cherrytree](https://www.giuspen.com/cherrytree/) 
+      * clockworkspheres specific
+         * [centos based packer container recipe](https://github.com/clockworksspheres/oci-containers/tree/dev/cs-containers/os-based/centos/productivity/cherrytree)
+      * external to the project
+         * []() 
+
+   * [vym](http://www.insilmaril.de/vym/) ()
+      * clockworkspheres specific
+         * [centos based](https://github.com/clockworksspheres/oci-containers/tree/dev/cs-containers/os-based/centos/productivity/vym) 
+      * external to the project
+         * []() 
+
+   * [hamster-time-tracker](https://github.com/projecthamster/hamster) ()
+      * clockworkspheres specific
+         * [centos based](https://github.com/clockworksspheres/oci-containers/tree/dev/cs-containers/os-based/centos/productivity/hamster)
+      * external to the project
+         * []() 
+
    * [PlantUML](https://plantuml.com/)
+      * clockworkspheres specific
+         * []() 
+      * external to the project
+         * []() 
+
    * [ghidra](https://ghidra-sre.org/)
+      * clockworkspheres specific
+         * []() 
+      * external to the project
+         * []() 
 
    * Please note the link pointers to other container collections in the oci-containers project - these links can be used as reference for learning container tech : https://github.com/clockworksspheres/oci-containers/tree/dev/awesome-container-links
 
