@@ -18,6 +18,9 @@ The [Harbor](https://goharbor.io/) container registry will house the containers 
 
 Cool cloud realated [Awesome](https://github.com/clockworksspheres/oci-containers/tree/dev/awesome-lists) lists
 
+[Setting up dev environment on a macOS Catalina laptop](https://github.com/clockworksspheres/oci-containers/blob/dev/README-macos-host-setup-catalina.md) for building packer recipes
+
+
 # Initial hardware setup for the prototype of the project:
 
 Odroid H2+
