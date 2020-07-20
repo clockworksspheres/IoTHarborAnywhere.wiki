@@ -52,7 +52,7 @@ h2plus/
             ├── hal
             ├── ifcfg-wlan0
             ├── include
-            *├── install.sh*
+            ├── install.sh  # script to install this driver...
             ├── Kconfig
             ├── Makefile
             ├── modules.order
