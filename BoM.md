@@ -10,7 +10,7 @@ https://www.hardkernel.com/shop/odroid-h2plus/
    https://www.hardkernel.com/shop/samsung-16gb-ddr4-pc4-19200-so-dimm/
 
 256Gb M.2 NVME SSD - for Operating system \
-   https://www.amazon.com/Samsung-250GB-SATA-Internal-MZ-N6E250BW/dp/B07864V6CK/ref=sr_1_48
+https://www.amazon.com/Samsung-250GB-SATA-Internal-MZ-N6E250BW/dp/B07864V6CK/ref=sr_1_48
 
 2T SATA III SSD - for Harbor repo, and other data \
 https://www.amazon.com/Samsung-860-EVO-SATA-Interno/dp/B0786QNSBD/ref=sr_1_1
@@ -35,7 +35,7 @@ https://www.hardkernel.com/shop/wifi-module-0/
 WiFi Module 3 \
 https://www.hardkernel.com/shop/wifi-module-3/
 
-## root filesystem notes:
+## Note on root filesystem notes:
 
  - The default Debian 10 install - if one chooses to allow the installer to create the partitions on the media, requires a size larger than 32Gb to do the auto partitioning.  So, one would need a 64Gb or larger emmc, otherwise one will need to have the skills to manually partiiton and manage the OS install.  Since I am trying to keep this as simple as possible, manual partitioning will not be part of the documented setup.  One could put the OS on a USB3 disk, but one would wonder why - with emmc, pcie M.2 NVME and SATA III possabilities.
 
@@ -51,28 +51,36 @@ https://www.hardkernel.com/shop/128gb-emmc-module-h2/
 USB emmc writer \
 https://www.hardkernel.com/shop/usb3-0-emmc-module-writer/
 
-## pcie M.2 NVME hard drive choices
+## Some pcie M.2 NVME hard drive choices
 
 128Gb M.2 NVME hard drive \
+https://www.amazon.com/Samsung-250GB-SATA-Internal-MZ-N6E250BW/dp/B07864V6CK/ref=sr_1_48 \
+https://www.amazon.com/Samsung-970-EVO-Plus-MZ-V7S250B/dp/B07MG119KG/ref=pd_di_sccai_7
 
-
-
-
-256Gb M.2 NVME hard drive \
+500Gb M.2 NVME hard drive \
+https://www.amazon.com/Samsung-500GB-SATA-Internal-MZ-N6E500BW/dp/B078218TWQ/ref=pd_di_sccai_2/147-9989453-3259351 \
+https://www.amazon.com/Samsung-970-EVO-500GB-MZ-V7E500BW/dp/B07BN4NJ2J/ref=pd_di_sccai_4/147-9989453-3259351
 
 512Gb M.2 NVME hard drive \
+https://www.amazon.com/Samsung-SSD-970-PRO-512GB/dp/B07C8Y31G2/ref=pd_di_sccai_5/147-9989453-3259351
 
 1T M.2 NVME hard drive \
+https://www.amazon.com/Samsung-860-SATA-Internal-MZ-N6E1T0BW/dp/B07822Z77M/ref=pd_di_sccai_3/147-9989453-3259351 \
+https://www.amazon.com/Samsung-970-PRO-Internal-MZ-V7P1T0BW/dp/B07BYHGNB5/ref=pd_di_sccai_6/147-9989453-3259351
 
 2T M.2 NVME hard drive \
+https://www.amazon.com/Samsung-860-SATA-Internal-MZ-N6E2T0BW/dp/B07822SVMS/ref=pd_di_sccai_1/147-9989453-3259351 \
+https://www.amazon.com/Samsung-970-EVO-Plus-MZ-V7S2T0B/dp/B07MFZXR1B/ref=pd_di_sccai_3/147-9989453-3259351
 
 
-## SATA III hard drives
+## possible SATA III hard drives
 
 
-2T SATA III SSD - for Harbor repo, and other data \
+2T SATA III SSD \
 https://www.amazon.com/Samsung-860-EVO-SATA-Interno/dp/B0786QNSBD/ref=sr_1_1
 
+4T SATA III SSD \
+https://www.amazon.com/Samsung-860-EVO-SATA-Interno/dp/B07864XY8B/
 
 
 
