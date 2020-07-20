@@ -31,7 +31,7 @@ The two 2.5Gb ethernet port dkms drivers need to be installed manually to get th
 Drivers and instructions downloaded to a MBR/FAT32 formatted USB stick, for installation on the platform, once the OS was installed via USB stick (Debian 10 DVD 1 imaged), drivers copied to root's home directory and installed from there.
 
 (show 'tree' of directory and files)
-
+'''
 h2plus/
 ├── 2_5Gethernet
 │   ├── odroid-h2_application_note_install_ethernet_driver_on_h2plus [ODROID Wiki].pdf
@@ -64,7 +64,7 @@ h2plus/
             ├── repoTest2.htm
             ├── runwpa
             └── wlan0dhcp
-
+'''
 
 
 All required deb packages to be able to install drivers were available via that install DVD image.  I installed the following on the base install of Debian 10 (XFCE, ssh, print-server, system administration tools) 
