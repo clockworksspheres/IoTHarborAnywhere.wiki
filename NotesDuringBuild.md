@@ -42,4 +42,6 @@ All required deb packages to be able to install drivers were available via that 
 [] get kanban stuff checked in to clockworkspheres repo \
 [] add interface to sync local kanban repo to github project both up and down
 
- 
+[] put together a 'useful tools' list to put together for the platform
+[] Check out Xpra, X2go, nomachine - compare, decide which or making available multiple... 
+
