@@ -2,11 +2,11 @@
 
 # 2020-07-20 10:00am
 
-## Filesystem related \
+## Filesystem related
 
 The default Debian 10 install - if one chooses to allow the installer to create the partitions on the media, requires a size larger than 32Gb to do the auto partitioning. So, one would need a 64Gb or larger emmc, otherwise one will need to have the skills to manually partiiton and manage the OS install. Since I am trying to keep this as simple as possible, manual partitioning will not be part of the documented setup. One could put the OS on a USB3 disk, but one would wonder why - with emmc, pcie M.2 NVME and SATA III possabilities.
 
-## Driver related \
+## Driver related
 
 The two 2.5Gb ethernet port dkms drivers need to be installed manually to get the ports to work.  [Instructions can be found here.](https://wiki.odroid.com/odroid-h2/hardware/install_r8125_dkms)
 
