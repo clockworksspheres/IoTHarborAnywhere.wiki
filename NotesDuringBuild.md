@@ -8,6 +8,19 @@ The default Debian 10 install - if one chooses to allow the installer to create 
 
 ### Driver related
 
+apt packages to install prior to attempting to build dkms \
+git \
+dkms \
+firmware-linux-free \
+linux-base \
+linux-compiler-gcc-8-x86 \
+linux-headers* \
+linux-image \
+linux-image-amd64 \
+linux-kbuild 
+
+
+
 The two 2.5Gb ethernet port dkms drivers need to be installed manually to get the ports to work.  [Instructions can be found here.](https://wiki.odroid.com/odroid-h2/hardware/install_r8125_dkms)
 
 
@@ -18,6 +31,41 @@ The two 2.5Gb ethernet port dkms drivers need to be installed manually to get th
 Drivers and instructions downloaded to a MBR/FAT32 formatted USB stick, for installation on the platform, once the OS was installed via USB stick (Debian 10 DVD 1 imaged), drivers copied to root's home directory and installed from there.
 
 (show 'tree' of directory and files)
+
+h2plus/
+├── 2_5Gethernet
+│   ├── odroid-h2_application_note_install_ethernet_driver_on_h2plus [ODROID Wiki].pdf
+│   ├── odroid-h2_hardware_install_ethernet_driver_on_h2plus [ODROID Wiki].pdf
+│   ├── odroid-h2_hardware_install_r8125_dkms [ODROID Wiki].pdf
+│   └── realtek-r8125-dkms_9.003.05-1_amd64.deb
+└── wireless
+    └── rtl18812au
+        ├── README.md
+        └── rtl8812au
+            ├── 8812au.ko
+            ├── 8812au.mod.c
+            ├── 8812au.mod.o
+            ├── 8812au.o
+            ├── clean
+            ├── core
+            ├── dkms.conf
+            ├── hal
+            ├── ifcfg-wlan0
+            ├── include
+            *├── install.sh*
+            ├── Kconfig
+            ├── Makefile
+            ├── modules.order
+            ├── Module.symvers
+            ├── os_dep
+            ├── project
+            ├── README.md
+            ├── repoTest1.js
+            ├── repoTest2.htm
+            ├── runwpa
+            └── wlan0dhcp
+
+
 
 All required deb packages to be able to install drivers were available via that install DVD image.  I installed the following on the base install of Debian 10 (XFCE, ssh, print-server, system administration tools) 
  * build-essentials, git, dkms + (kernel headers + kernel utils)) 
