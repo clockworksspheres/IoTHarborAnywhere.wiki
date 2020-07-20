@@ -41,7 +41,7 @@ https://www.hardkernel.com/shop/wifi-module-3/
 
 ## emmc opptions
 
-64Gb emmc \ 
+64Gb emmc \
 https://www.hardkernel.com/shop/64gb-emmc-module-h2/
 
 
