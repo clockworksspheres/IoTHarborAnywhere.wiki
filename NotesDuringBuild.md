@@ -25,7 +25,7 @@ All required deb packages to be able to install drivers were available via that 
  * dkms
  * (kernel headers + kernel utils - need to get list from synaptic)
   
-## Tasks tha tneed to be done...
+## Tasks that need to be done...
 
 
 [] Need to get default install documented - screens as well?? \
