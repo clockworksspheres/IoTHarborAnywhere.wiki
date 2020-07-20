@@ -26,6 +26,6 @@ The two 2.5Gb ethernet port dkms drivers need to be installed manually to get th
 [] Use platform for portable pen testing platform \
 [] for portable platform for network instatiation in the field (ie all network services required, tools, etc) \
 [] get kanban stuff checked in to clockworkspheres repo \
-[] add interface to sync local kanban repo to github project both up and down \
+[] add interface to sync local kanban repo to github project both up and down
 
  
