@@ -1,6 +1,6 @@
 
 
-# 2020-07-20 10:00am
+# 2020-07-20
 
 ## Filesystem related
 
@@ -11,12 +11,26 @@ The default Debian 10 install - if one chooses to allow the installer to create 
 The two 2.5Gb ethernet port dkms drivers need to be installed manually to get the ports to work.  [Instructions can be found here.](https://wiki.odroid.com/odroid-h2/hardware/install_r8125_dkms)
 
 
-[Installation of wireless dkms](https://wiki.odroid.com/odroid-h2/application_note/howto_wifi_driver_rtl8812au) for [WiFi Module 5 and 5A.](https://www.hardkernel.com/shop/wifi-module-5a/)
+[Installation of wireless dkms](https://wiki.odroid.com/odroid-h2/application_note/howto_wifi_driver_rtl8812au) for [WiFi Module 5 and 5A.](https://www.hardkernel.com/shop/wifi-module-5a/)  Wifi module 0 and 3 shouldn't need additional drivers - they should be auto recognized and used by the Debian 10 install process.  My initial process used the install of the module 5 wifi module.
 
 [Installation](https://wiki.odroid.com/odroid-h2/application_note/howto_install_vu_touchdriver) of [ODROID-VU(5/7/7+) Touch Screen](https://www.hardkernel.com/shop/odroid-vu7a-plus-7inch-hdmi-display-with-multi-touch-and-audio-capability/) Driver
+
+Drivers and instructions downloaded to a MBR/FAT32 formatted USB stick, for installation on the platform, once the OS was installed via USB stick (Debian 10 DVD 1 imaged), drivers copied to root's home directory and installed from there.
+
+(show 'tree' of directory and files)
+
+All required deb packages to be able to install drivers were available via that install DVD image.  I installed the following on the base install of Debian 10 (XFCE, ssh, print-server, system administration tools) 
+ * build-essentials, git, dkms + (kernel headers + kernel utils)) 
+ * git
+ * dkms
+ * (kernel headers + kernel utils - need to get list from synaptic)
   
 ## Tasks tha tneed to be done...
 
+
+[] Need to get default install documented - screens as well?? \
+[] Plus drivers documented once I get the list from synaptic \
+[] Document discussion on architecture for ansible/puppet/cfengine automation for the above two, to create an image that can be installed onto hardware before hardware is installed on the board (emmc/M.2 NVME/SATA disk) \
 [] Need to build hardware BoM for standard, easy, repeatable build \
 [] Need prices for build as of X date \
 [] Need abstract with BoM for intended purpose \
