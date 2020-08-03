@@ -1,7 +1,5 @@
 Bill of Materials (BoM)
 
-## Hardware to purchase to re-create this project
-
 ---
 
 ## Replicating single working build as of 8/3/2020:
