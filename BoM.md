@@ -25,15 +25,14 @@ replicating single working build:
 
 | Item                  | Cost   | Link |
 |-----------------------|    ---:|------|
-| Odroid H2+            | 119.00 | https://www.hardkernel.com/shop/odroid-h2plus/ |
-| WiFi Module 0         |   5.90 | https://www.hardkernel.com/shop/wifi-module-0/ |
-| 2 x 16Mb DDR4 SODIMM  | 134.00 | https://www.hardkernel.com/shop/samsung-16gb-ddr4-pc4-19200-so-dimm/ |
-| 256Gb M.2 NVME SSD    |  60.00 | https://www.amazon.com/Samsung-250GB-SATA-Internal-MZ-N6E250BW/dp/B07864V6CK/ref=sr_1_48 |
-| 2T SATA III SSD       | 330.00  | https://www.amazon.com/Samsung-860-EVO-SATA-Interno/dp/B0786QNSBD/ref=sr_1_1 |
-| ODROID-H2 Type 3 Case |  16.00 | https://www.hardkernel.com/shop/odroid-h2-case-3/ |
+| Odroid H2+            | $119.00 | https://www.hardkernel.com/shop/odroid-h2plus/ |
+| WiFi Module 0         |   $5.90 | https://www.hardkernel.com/shop/wifi-module-0/ |
+| 2 x 16Mb DDR4 SODIMM  | $134.00 | https://www.hardkernel.com/shop/samsung-16gb-ddr4-pc4-19200-so-dimm/ |
+| 256Gb M.2 NVME SSD    |  $60.00 | https://www.amazon.com/Samsung-250GB-SATA-Internal-MZ-N6E250BW/dp/B07864V6CK/ref=sr_1_48 |
+| 2T SATA III SSD       | $330.00  | https://www.amazon.com/Samsung-860-EVO-SATA-Interno/dp/B0786QNSBD/ref=sr_1_1 |
+| ODROID-H2 Type 3 Case |  $16.00 | https://www.hardkernel.com/shop/odroid-h2-case-3/ |
+|  | Total: $783.90 | Note: that is without Shipping, Taxes, Customs, etc. |
 
-
-Shipping, Taxes, Customs, etc not included.
 
 ---
 
