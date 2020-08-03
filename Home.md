@@ -23,7 +23,7 @@ Cool cloud realated [Awesome](https://github.com/clockworksspheres/oci-container
 
 # Initial hardware setup for the prototype of the project:
 
-Odroid H2+
+   * Odroid H2+
    * 32Gb DDR4 memory
    * 256Gb M.2 NVME SSD for the OS
    * 2T Samsung 960 SATA III ssd for project space (container and project storage)
