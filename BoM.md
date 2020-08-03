@@ -24,7 +24,7 @@ replicating single working build:
 
 
 | Item                  | Cost   | Link |
-|-----------------------|    :---|------|
+|-----------------------|    ---:|------|
 | Odroid H2+            | 119.00 | https://www.hardkernel.com/shop/odroid-h2plus/ |
 | WiFi Module 0         |   5.90 | https://www.hardkernel.com/shop/wifi-module-0/ |
 | 2 x 16Mb DDR4 SODIMM  | 134.00 | https://www.hardkernel.com/shop/samsung-16gb-ddr4-pc4-19200-so-dimm/ |
