@@ -20,7 +20,7 @@ https://www.hardkernel.com/shop/odroid-h2-case-4/
 
 ---
 
-replicating single working build:
+Replicating single working build as of 8/3/2020:
 
 
 | Item                  | Cost   | Link |
