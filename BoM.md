@@ -31,7 +31,7 @@ replicating single working build:
 | 256Gb M.2 NVME SSD    |  $60.00 | https://www.amazon.com/Samsung-250GB-SATA-Internal-MZ-N6E250BW/dp/B07864V6CK/ref=sr_1_48 |
 | 2T SATA III SSD       | $330.00  | https://www.amazon.com/Samsung-860-EVO-SATA-Interno/dp/B0786QNSBD/ref=sr_1_1 |
 | ODROID-H2 Type 3 Case |  $16.00 | https://www.hardkernel.com/shop/odroid-h2-case-3/ |
-|  | Total: $783.90 | Note: that is without Shipping, Taxes, Customs, etc. |
+|  | Total: $783.90 | Note: That is without Shipping, Taxes, Customs, etc. |
 
 
 ---
