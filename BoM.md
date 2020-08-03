@@ -2,6 +2,26 @@ Bill of Materials (BoM)
 
 ## Hardware to purchase to re-create this project
 
+---
+
+## Replicating single working build as of 8/3/2020:
+
+
+| Item                  | Cost   | Link |
+|-----------------------|    ---:|------|
+| Odroid H2+            | $119.00 | https://www.hardkernel.com/shop/odroid-h2plus/ |
+| WiFi Module 0         |   $5.90 | https://www.hardkernel.com/shop/wifi-module-0/ |
+| 2 x 16Mb DDR4 SODIMM  | $134.00 | https://www.hardkernel.com/shop/samsung-16gb-ddr4-pc4-19200-so-dimm/ |
+| 256Gb M.2 NVME SSD    |  $60.00 | https://www.amazon.com/Samsung-250GB-SATA-Internal-MZ-N6E250BW/dp/B07864V6CK/ref=sr_1_48 |
+| 2Tb SATA III SSD       | $330.00  | https://www.amazon.com/Samsung-860-EVO-SATA-Interno/dp/B0786QNSBD/ref=sr_1_1 |
+| ODROID-H2 Type 3 Case |  $16.00 | https://www.hardkernel.com/shop/odroid-h2-case-3/ |
+|  | Total: $783.90 | Note: That is without Shipping, Taxes, Customs, etc. |
+
+
+---
+
+## Hardware to purchase to re-create this project
+
 Odoid H2+ board \
 https://www.hardkernel.com/shop/odroid-h2plus/
 
@@ -17,22 +37,6 @@ https://www.amazon.com/Samsung-860-EVO-SATA-Interno/dp/B0786QNSBD/ref=sr_1_1
 
 ODROID-H2 Case Type 4 \
 https://www.hardkernel.com/shop/odroid-h2-case-4/
-
----
-
-Replicating single working build as of 8/3/2020:
-
-
-| Item                  | Cost   | Link |
-|-----------------------|    ---:|------|
-| Odroid H2+            | $119.00 | https://www.hardkernel.com/shop/odroid-h2plus/ |
-| WiFi Module 0         |   $5.90 | https://www.hardkernel.com/shop/wifi-module-0/ |
-| 2 x 16Mb DDR4 SODIMM  | $134.00 | https://www.hardkernel.com/shop/samsung-16gb-ddr4-pc4-19200-so-dimm/ |
-| 256Gb M.2 NVME SSD    |  $60.00 | https://www.amazon.com/Samsung-250GB-SATA-Internal-MZ-N6E250BW/dp/B07864V6CK/ref=sr_1_48 |
-| 2Tb SATA III SSD       | $330.00  | https://www.amazon.com/Samsung-860-EVO-SATA-Interno/dp/B0786QNSBD/ref=sr_1_1 |
-| ODROID-H2 Type 3 Case |  $16.00 | https://www.hardkernel.com/shop/odroid-h2-case-3/ |
-|  | Total: $783.90 | Note: That is without Shipping, Taxes, Customs, etc. |
-
 
 ---
 
