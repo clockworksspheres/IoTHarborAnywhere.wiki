@@ -28,6 +28,10 @@ Cool cloud realated [Awesome](https://github.com/clockworksspheres/oci-container
    * 256Gb M.2 NVME SSD for the OS
    * 2T Samsung 960 SATA III ssd for project space (container and project storage)
 
+Bill of Materials - [BoM](https://github.com/clockworksspheres/IoTHarborAnywhere/wiki/BoM)
+
+---
+
 # Initial OS setup for the prototype of the project
 
 * Debian 10
