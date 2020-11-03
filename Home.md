@@ -1,7 +1,7 @@
 #Welcome to the IoTHarborAnywhere wiki!
 
 ## NOTE on recent events:
-* docker [announcements]((https://github.com/clockworksspheres/IoTHarborAnywhere/wiki/ANoteOnDockerhubLimitingPulls)
+* docker [announcements](https://github.com/clockworksspheres/IoTHarborAnywhere/wiki/ANoteOnDockerhubLimitingPulls)
 
 # Introduction
 
