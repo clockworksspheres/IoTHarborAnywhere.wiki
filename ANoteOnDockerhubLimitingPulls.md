@@ -16,14 +16,14 @@ This is where the IoTHarborAnywhere project can become really valuable - or at l
    * dockerhub/cloud provider/OS provider/collaborator/3rd party
    * need web or other net framework set up to download and maintain within limits, or with license(s)
    * beach-head management (to insure continuous integrity/continuous monitoring viability)
-* package container repos  - similar to packnmove - 
-* move/transport/send repo
-* set up repo on far side (unpack)
-* localize 
+* Package container repos  - similar to packnmove - 
+* Move/transport/send repo
+* Set up repo on far side (unpack)
+* Localize 
    * set up registry
    * cookiecutter set up any local configuration for repo or registry
    * additional cookiecutter configurations per wrapper service as necessary
-* add launch script to load containers (needed ones) from the repo into registry
+* Add launch script to load containers (needed ones) from the repo into registry
 
 
 # References:
