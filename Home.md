@@ -21,7 +21,13 @@ The [Harbor](https://goharbor.io/) container registry will house the containers 
 
 Cool cloud realated [Awesome](https://github.com/clockworksspheres/oci-containers/tree/dev/awesome-lists) lists
 
-[Setting up dev environment on a macOS Catalina laptop](https://github.com/clockworksspheres/oci-containers/blob/dev/README-macos-host-setup-catalina.md) for building packer recipes
+
+# Setting up container dev environments
+
+[Setting up a dev environment on a Windows 10 sytem witn Docker Desktop on WSL2 installed Ubuntu 20.04](https://github.com/clockworksspheres/oci-containers/blob/dev/README-windows10-host-setup.md)
+
+[Setting up a dev environment on Lubuntu 20.04](https://github.com/clockworksspheres/oci-containers/blob/dev/README-lubuntu-host-setup-20.04.md)
+[Setting up a dev environment on a macOS Catalina laptop](https://github.com/clockworksspheres/oci-containers/blob/dev/README-macos-host-setup-catalina.md) for building packer recipes
 
 
 # Initial hardware setup for the prototype of the project:
